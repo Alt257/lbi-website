@@ -103,16 +103,18 @@ main {
 }
 
 .pill {
+  --pill-gradient: var(--red-to-pink-to-purple-horizontal-gradient);
+  --pill-bg: color-mix(in srgb, var(--pill-accent) 5%, transparent);
   display: flex;
   align-items: center;
-  background: color-mix(in srgb, var(--pill-accent) 5%, transparent);
+  background:
+    var(--pill-bg) padding-box;
   color: var(--pill-accent);
   padding-inline: 0.75rem;
   padding-block: 0.375rem;
   border: 2px solid var(--pill-accent);
   border-radius: 2.75rem;
-  transition: background 0.3s ease;
-  font-family: var(--inter-font);
+  transition: background 0.52s ease;
   font-size: 0.875rem;
   font-style: normal;
   font-weight: 500;
@@ -123,24 +125,25 @@ main {
 }
 
 .pill:hover {
-  background: color-mix(in srgb, var(--pill-accent) 25%, transparent);
+  /*background: color-mix(in srgb, var(--pill-accent) 25%, transparent);*/
+  --pill-bg: color-mix(in srgb, var(--pill-accent) 25%, transparent);
 }
 
-.pill-group > :nth-child(6n + 1) .pill {
-  --pill-accent: var(--electric-blue);
-}
-.pill-group > :nth-child(6n + 2) .pill {
-  --pill-accent: var(--vivid-pink);
-}
-.pill-group > :nth-child(6n + 3) .pill {
-  --pill-accent: var(--electric-violet);
-}
+/*.pill-group > :nth-child(6n + 1) .pill {*/
+/*  --pill-accent: var(--electric-blue);*/
+/*}*/
+/*.pill-group > :nth-child(6n + 2) .pill {*/
+/*  --pill-accent: var(--vivid-pink);*/
+/*}*/
+/*.pill-group > :nth-child(6n + 3) .pill {*/
+/*  --pill-accent: var(--electric-violet);*/
+/*}*/
 
-.pill-group > :nth-child(6n + 4) .pill,
-.pill-group > :nth-child(6n + 5) .pill,
-.pill-group > :nth-child(6n + 6) .pill {
-  --pill-accent: var(--hot-red);
-}
+/*.pill-group > :nth-child(6n + 4) .pill,*/
+/*.pill-group > :nth-child(6n + 5) .pill,*/
+/*.pill-group > :nth-child(6n + 6) .pill {*/
+/*  --pill-accent: var(--hot-red);*/
+/*}*/
 
 .pill-group svg {
   margin-inline-start: 0.25rem;
