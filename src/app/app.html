@@ -20,32 +20,34 @@
       <div class="pill-group">
         @for (item of [
           { title: 'Démêle mot', link: 'https://www.demele-mot.la-bonne-idee.com',
-            description: '',
+            description: "« Démêle mot » est un outil pédagogique à l'intention des professeurs et des tuteurs.",
           },
           { title: 'Démêle mot: Fruits', link: 'https://www.demele-mot.fruits.la-bonne-idee.com/',
-            description: 'Démêle mot avec une liste de fruits.',
+            description: 'Démêle les mots en te servant d\'une liste de fruits',
           },
         ]; track item.title) {
-          <a
-            class="pill"
-            [href]="item.link"
-            target="_blank"
-            rel="noopener"
-          >
-            <h2>{{ item.title }}</h2>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              height="14"
-              viewBox="0 -960 960 960"
-              width="14"
-              fill="currentColor"
+          <div>
+            <a
+              class="pill"
+              [href]="item.link"
+              target="_blank"
+              rel="noopener"
             >
-              <path
-                d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z"
-              />
-            </svg>
-          </a>
-          <p>{{item.description}}</p>
+              <h2>{{ item.title }}</h2>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="14"
+                viewBox="0 -960 960 960"
+                width="14"
+                fill="currentColor"
+              >
+                <path
+                  d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z"
+                />
+              </svg>
+            </a>
+            <p>{{item.description}}</p>
+          </div>
         }
       </div>
       <div class="social-links">
